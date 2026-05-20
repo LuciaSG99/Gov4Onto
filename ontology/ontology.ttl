@@ -1,0 +1,288 @@
+@prefix : <http://w3id.org/gov4onto#> .
+@prefix mod: <https://w3id.org/mod#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix xml: <http://www.w3.org/XML/1998/namespace> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix vann: <http://purl.org/vocab/vann/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix gov4onto: <http://w3id.org/gov4onto#> .
+@base <http://w3id.org/gov4onto#> .
+
+<http://w3id.org/gov4onto#> rdf:type owl:Ontology ;
+                             owl:versionIRI <http://w3id.org/gov4onto/1.0.0> ;
+                             dcterms:created "2026-05-20"^^xsd:date ;
+                             dcterms:creator "Lucía Sánchez-González"@es ,
+                                             "María Poveda-Villalón"@es ,
+                                             "Oscar Corcho"@es ;
+                             dcterms:description "This ontology represents concepts for ontology governance frameworks."@en ;
+                             dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+                             dcterms:title "Gov4Onto - Ontology for Ontology Governance"@en ;
+                             vann:preferredNamespacePrefix "gov4onto" ;
+                             vann:preferredNamespaceUri <http://w3id.org/gov4onto#> ;
+                             owl:versionInfo "1.0.0" ;
+                             mod:createdWith <https://chowlk.linkeddata.es/> .
+
+#################################################################
+#    Annotation properties
+#################################################################
+
+###  http://purl.org/dc/terms/created
+dcterms:created rdf:type owl:AnnotationProperty .
+
+
+###  http://purl.org/dc/terms/creator
+dcterms:creator rdf:type owl:AnnotationProperty .
+
+
+###  http://purl.org/dc/terms/description
+dcterms:description rdf:type owl:AnnotationProperty .
+
+
+###  http://purl.org/dc/terms/license
+dcterms:license rdf:type owl:AnnotationProperty .
+
+
+###  http://purl.org/dc/terms/title
+dcterms:title rdf:type owl:AnnotationProperty .
+
+
+###  http://purl.org/vocab/vann/preferredNamespacePrefix
+vann:preferredNamespacePrefix rdf:type owl:AnnotationProperty .
+
+
+###  http://purl.org/vocab/vann/preferredNamespaceUri
+vann:preferredNamespaceUri rdf:type owl:AnnotationProperty .
+
+
+###  http://www.w3.org/2002/07/owl#versionIRI
+owl:versionIRI rdf:type owl:AnnotationProperty .
+
+
+###  http://www.w3.org/2002/07/owl#versionInfo
+owl:versionInfo rdf:type owl:AnnotationProperty .
+
+
+###  https://w3id.org/mod#createdWith
+mod:createdWith rdf:type owl:AnnotationProperty .
+
+
+#################################################################
+#    Datatypes
+#################################################################
+
+###  http://www.w3.org/2001/XMLSchema#date
+xsd:date rdf:type rdfs:Datatype .
+
+
+#################################################################
+#    Object Properties
+#################################################################
+
+###  http://w3id.org/gov4onto#executes
+gov4onto:executes rdf:type owl:ObjectProperty ;
+                  rdfs:domain gov4onto:Role ;
+                  rdfs:range gov4onto:Activity ;
+                  rdfs:label "executes" .
+
+
+###  http://w3id.org/gov4onto#guidesExecutionOf
+gov4onto:guidesExecutionOf rdf:type owl:ObjectProperty ;
+                           rdfs:domain gov4onto:Guideline ;
+                           rdfs:range gov4onto:Activity ;
+                           rdfs:label "guides execution of" .
+
+
+###  http://w3id.org/gov4onto#hasActivity
+gov4onto:hasActivity rdf:type owl:ObjectProperty ;
+                     rdfs:domain gov4onto:Stage ;
+                     rdfs:range gov4onto:Activity ;
+                     rdfs:label "has activity" .
+
+
+###  http://w3id.org/gov4onto#hasGovernanceComponent
+gov4onto:hasGovernanceComponent rdf:type owl:ObjectProperty ;
+                                rdfs:range gov4onto:GovernanceComponent ;
+                                rdfs:label "has governance component" .
+
+
+###  http://w3id.org/gov4onto#hasStage
+gov4onto:hasStage rdf:type owl:ObjectProperty ;
+                  rdfs:domain gov4onto:LifecycleModel ;
+                  rdfs:range gov4onto:Stage ;
+                  rdfs:label "has stage" .
+
+
+###  http://w3id.org/gov4onto#isAccountableOf
+gov4onto:isAccountableOf rdf:type owl:ObjectProperty ;
+                         rdfs:domain gov4onto:Role ;
+                         rdfs:range gov4onto:Responsibility ;
+                         rdfs:label "is accountable of" .
+
+
+###  http://w3id.org/gov4onto#isOperationalizedBy
+gov4onto:isOperationalizedBy rdf:type owl:ObjectProperty ;
+                             rdfs:domain gov4onto:Principle ;
+                             rdfs:range gov4onto:Requirement ;
+                             rdfs:label "is operationalized by" .
+
+
+###  http://w3id.org/gov4onto#isSpecifiedBy
+gov4onto:isSpecifiedBy rdf:type owl:ObjectProperty ;
+                       rdfs:domain gov4onto:Responsibility ;
+                       rdfs:range gov4onto:RACIMatrix ;
+                       rdfs:label "is specified by" .
+
+
+###  http://w3id.org/gov4onto#isSupportedBy
+gov4onto:isSupportedBy rdf:type owl:ObjectProperty ;
+                       rdfs:domain gov4onto:Requirement ;
+                       rdfs:range gov4onto:Guideline ;
+                       rdfs:label "is supported by" .
+
+
+###  http://w3id.org/gov4onto#representedIn
+gov4onto:representedIn rdf:type owl:ObjectProperty ;
+                       rdfs:domain gov4onto:LifecycleModel ;
+                       rdfs:range gov4onto:LifecycleDiagram ;
+                       rdfs:label "represented in" .
+
+
+###  https://w3id.org/gov4onto#assists
+<https://w3id.org/gov4onto#assists> rdf:type owl:ObjectProperty ;
+                                    rdfs:domain gov4onto:Resource ;
+                                    rdfs:range gov4onto:Activity ,
+                                               gov4onto:Stage .
+
+
+#################################################################
+#    Classes
+#################################################################
+
+###  http://w3id.org/gov4onto#Activity
+gov4onto:Activity rdf:type owl:Class ;
+                  rdfs:subClassOf gov4onto:LifecycleComponent ;
+                  rdfs:label "Activity" .
+
+
+###  http://w3id.org/gov4onto#GovernanceComponent
+gov4onto:GovernanceComponent rdf:type owl:Class ;
+                             rdfs:comment "A generic component that forms part of an ontology governance framework. Governance components represent the main elements used to structure, organise, operationalise, or support ontology governance."@en ;
+                             rdfs:label "Governance Component" .
+
+
+###  http://w3id.org/gov4onto#GovernanceFramework
+gov4onto:GovernanceFramework rdf:type owl:Class ;
+                             rdfs:comment "A structured framework that defines how ontology governance is organised, specified, implemented, and monitored within a given context. It may include normative, lifecycle, organisational, and operational components that guide the development, maintenance, publication, and use of ontologies."@en ;
+                             rdfs:label "Governance Framework" .
+
+
+###  http://w3id.org/gov4onto#GovernanceMechanism
+gov4onto:GovernanceMechanism rdf:type owl:Class ;
+                             rdfs:subClassOf gov4onto:NormativeComponent ;
+                             rdfs:label "Governance Mechanism" .
+
+
+###  http://w3id.org/gov4onto#Guideline
+gov4onto:Guideline rdf:type owl:Class ;
+                   rdfs:subClassOf gov4onto:GovernanceMechanism ;
+                   rdfs:label "Guideline" .
+
+
+###  http://w3id.org/gov4onto#LifecycleComponent
+gov4onto:LifecycleComponent rdf:type owl:Class ;
+                            rdfs:subClassOf gov4onto:GovernanceComponent ;
+                            rdfs:label "Lifecycle Component" .
+
+
+###  http://w3id.org/gov4onto#LifecycleDiagram
+gov4onto:LifecycleDiagram rdf:type owl:Class ;
+                          rdfs:label "Lifecycle Diagram" .
+
+
+###  http://w3id.org/gov4onto#LifecycleModel
+gov4onto:LifecycleModel rdf:type owl:Class ;
+                        rdfs:subClassOf gov4onto:LifecycleComponent ;
+                        rdfs:label "Lifecycle Model" .
+
+
+###  http://w3id.org/gov4onto#ManagementTool
+gov4onto:ManagementTool rdf:type owl:Class ;
+                        rdfs:subClassOf gov4onto:Resource ;
+                        rdfs:label "Management Tool" .
+
+
+###  http://w3id.org/gov4onto#NormativeComponent
+gov4onto:NormativeComponent rdf:type owl:Class ;
+                            rdfs:subClassOf gov4onto:GovernanceComponent ;
+                            rdfs:comment "A governance component that specifies the rules, expectations, principles, requirements, or recommendations that guide ontology governance. Normative components define what should be achieved or followed within a governance framework."@en ;
+                            rdfs:label "Normative Component" .
+
+
+###  http://w3id.org/gov4onto#OperationalComponent
+gov4onto:OperationalComponent rdf:type owl:Class ;
+                              rdfs:subClassOf gov4onto:GovernanceComponent ;
+                              rdfs:label "Operational Component" .
+
+
+###  http://w3id.org/gov4onto#OrganisationalComponent
+gov4onto:OrganisationalComponent rdf:type owl:Class ;
+                                 rdfs:label "Organisational Component" .
+
+
+###  http://w3id.org/gov4onto#Principle
+gov4onto:Principle rdf:type owl:Class ;
+                   rdfs:subClassOf gov4onto:GovernanceMechanism ;
+                   rdfs:label "Principle" .
+
+
+###  http://w3id.org/gov4onto#RACIMatrix
+gov4onto:RACIMatrix rdf:type owl:Class ;
+                    rdfs:subClassOf gov4onto:OrganisationalComponent ;
+                    rdfs:label "RACI Matrix" .
+
+
+###  http://w3id.org/gov4onto#Requirement
+gov4onto:Requirement rdf:type owl:Class ;
+                     rdfs:subClassOf gov4onto:GovernanceMechanism ;
+                     rdfs:label "Requirement" .
+
+
+###  http://w3id.org/gov4onto#Resource
+gov4onto:Resource rdf:type owl:Class ;
+                  rdfs:subClassOf gov4onto:OperationalComponent ;
+                  rdfs:label "Resource" .
+
+
+###  http://w3id.org/gov4onto#Responsibility
+gov4onto:Responsibility rdf:type owl:Class ;
+                        rdfs:subClassOf gov4onto:OrganisationalComponent ;
+                        rdfs:label "Responsibility" .
+
+
+###  http://w3id.org/gov4onto#Role
+gov4onto:Role rdf:type owl:Class ;
+              rdfs:subClassOf gov4onto:OrganisationalComponent ;
+              rdfs:label "Role" .
+
+
+###  http://w3id.org/gov4onto#Stage
+gov4onto:Stage rdf:type owl:Class ;
+               rdfs:subClassOf gov4onto:LifecycleComponent ;
+               rdfs:label "Stage" .
+
+
+###  http://w3id.org/gov4onto#Tool
+gov4onto:Tool rdf:type owl:Class ;
+              rdfs:subClassOf gov4onto:Resource ;
+              rdfs:label "Tool" .
+
+
+###  http://w3id.org/gov4onto#TrainingMaterial
+gov4onto:TrainingMaterial rdf:type owl:Class ;
+                          rdfs:subClassOf gov4onto:Resource ;
+                          rdfs:label "Training Material" .
+
+
+###  Generated by the OWL API (version 4.5.29.2024-05-13T12:11:03Z) https://github.com/owlcs/owlapi
