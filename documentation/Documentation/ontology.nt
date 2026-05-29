@@ -1,0 +1,314 @@
+<https://w3id.org/gov4onto#> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Ontology> .
+<https://w3id.org/gov4onto#> <http://www.w3.org/2002/07/owl#versionIRI> <https://w3id.org/gov4onto/1.0.0> .
+<https://w3id.org/gov4onto#> <http://purl.org/dc/terms/bibliographicCitation> "Gov4Onto:Ontology for Managing Ontology Governance, 2026. Lucía Sánchez-González, María Poveda Villalón, Oscar Corcho. https://w3id.org/gov4onto#"@en .
+<https://w3id.org/gov4onto#> <http://purl.org/dc/terms/created> "2026-05-20"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://w3id.org/gov4onto#> <http://purl.org/dc/terms/creator> "Lucía Sánchez González, María Poveda Villalón, and Oscar Corcho"@es .
+<https://w3id.org/gov4onto#> <http://purl.org/dc/terms/description> "This ontology represents concepts for ontology governance frameworks."@en .
+<https://w3id.org/gov4onto#> <http://purl.org/dc/terms/license> <https://creativecommons.org/licenses/by/4.0/> .
+<https://w3id.org/gov4onto#> <http://purl.org/dc/terms/title> "Gov4Onto - Ontology for Ontology Governance"@en .
+<https://w3id.org/gov4onto#> <http://purl.org/vocab/vann/preferredNamespacePrefix> "gov4onto" .
+<https://w3id.org/gov4onto#> <http://purl.org/vocab/vann/preferredNamespaceUri> <https://w3id.org/gov4onto#> .
+<https://w3id.org/gov4onto#> <http://www.w3.org/2002/07/owl#versionInfo> "1.0.0" .
+<https://w3id.org/gov4onto#> <https://w3id.org/mod#createdWith> <https://chowlk.linkeddata.es/> .
+# 
+# 
+# #################################################################
+# #
+# #    Annotation properties
+# #
+# #################################################################
+# 
+# 
+# http://purl.org/dc/terms/bibliographicCitation
+<http://purl.org/dc/terms/bibliographicCitation> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+# 
+# http://purl.org/dc/terms/created
+<http://purl.org/dc/terms/created> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+# 
+# http://purl.org/dc/terms/creator
+<http://purl.org/dc/terms/creator> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+# 
+# http://purl.org/dc/terms/description
+<http://purl.org/dc/terms/description> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+# 
+# http://purl.org/dc/terms/license
+<http://purl.org/dc/terms/license> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+# 
+# http://purl.org/dc/terms/title
+<http://purl.org/dc/terms/title> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+# 
+# http://purl.org/vocab/vann/preferredNamespacePrefix
+<http://purl.org/vocab/vann/preferredNamespacePrefix> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+# 
+# http://purl.org/vocab/vann/preferredNamespaceUri
+<http://purl.org/vocab/vann/preferredNamespaceUri> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+# 
+# http://www.w3.org/2002/07/owl#versionIRI
+<http://www.w3.org/2002/07/owl#versionIRI> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+# 
+# http://www.w3.org/2002/07/owl#versionInfo
+<http://www.w3.org/2002/07/owl#versionInfo> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+# 
+# https://w3id.org/mod#createdWith
+<https://w3id.org/mod#createdWith> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+# 
+# 
+# 
+# #################################################################
+# #
+# #    Datatypes
+# #
+# #################################################################
+# 
+# 
+# http://www.w3.org/2001/XMLSchema#date
+<http://www.w3.org/2001/XMLSchema#date> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2000/01/rdf-schema#Datatype> .
+# 
+# 
+# 
+# #################################################################
+# #
+# #    Object Properties
+# #
+# #################################################################
+# 
+# 
+# https://w3id.org/gov4onto#assists
+<https://w3id.org/gov4onto#assists> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://w3id.org/gov4onto#assists> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/gov4onto#Resource> .
+<https://w3id.org/gov4onto#assists> <http://www.w3.org/2000/01/rdf-schema#range> <https://w3id.org/gov4onto#Activity> .
+<https://w3id.org/gov4onto#assists> <http://www.w3.org/2000/01/rdf-schema#comment> "Relates a resource to a governance activity that it helps to perform or support."@en .
+<https://w3id.org/gov4onto#assists> <http://www.w3.org/2000/01/rdf-schema#label> "assists" .
+# 
+# https://w3id.org/gov4onto#executes
+<https://w3id.org/gov4onto#executes> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://w3id.org/gov4onto#executes> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/gov4onto#Role> .
+<https://w3id.org/gov4onto#executes> <http://www.w3.org/2000/01/rdf-schema#range> <https://w3id.org/gov4onto#Activity> .
+<https://w3id.org/gov4onto#executes> <http://www.w3.org/2000/01/rdf-schema#comment> "Relates a role to a governance activity that the role performs or participates in."@en .
+<https://w3id.org/gov4onto#executes> <http://www.w3.org/2000/01/rdf-schema#label> "executes" .
+# 
+# https://w3id.org/gov4onto#governsOntology
+<https://w3id.org/gov4onto#governsOntology> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://w3id.org/gov4onto#governsOntology> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/gov4onto#GovernanceFramework> .
+<https://w3id.org/gov4onto#governsOntology> <http://www.w3.org/2000/01/rdf-schema#range> <https://w3id.org/gov4onto#GovernedOntology> .
+<https://w3id.org/gov4onto#governsOntology> <http://www.w3.org/2000/01/rdf-schema#comment> "Relates a governance framework to an ontology whose governance is defined or supported by that framework."@en .
+<https://w3id.org/gov4onto#governsOntology> <http://www.w3.org/2000/01/rdf-schema#label> "governs ontology" .
+# 
+# https://w3id.org/gov4onto#guidesExecutionOf
+<https://w3id.org/gov4onto#guidesExecutionOf> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://w3id.org/gov4onto#guidesExecutionOf> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/gov4onto#Guideline> .
+<https://w3id.org/gov4onto#guidesExecutionOf> <http://www.w3.org/2000/01/rdf-schema#range> <https://w3id.org/gov4onto#Activity> .
+<https://w3id.org/gov4onto#guidesExecutionOf> <http://www.w3.org/2000/01/rdf-schema#comment> "Relates a guideline to a governance activity whose execution it supports."@en .
+<https://w3id.org/gov4onto#guidesExecutionOf> <http://www.w3.org/2000/01/rdf-schema#label> "guides execution of" .
+# 
+# https://w3id.org/gov4onto#hasActivity
+<https://w3id.org/gov4onto#hasActivity> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://w3id.org/gov4onto#hasActivity> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/gov4onto#Stage> .
+<https://w3id.org/gov4onto#hasActivity> <http://www.w3.org/2000/01/rdf-schema#range> <https://w3id.org/gov4onto#Activity> .
+<https://w3id.org/gov4onto#hasActivity> <http://www.w3.org/2000/01/rdf-schema#comment> "Relates a lifecycle stage to an activity carried out within that stage."@en .
+<https://w3id.org/gov4onto#hasActivity> <http://www.w3.org/2000/01/rdf-schema#label> "has activity" .
+# 
+# https://w3id.org/gov4onto#hasGovernanceComponent
+<https://w3id.org/gov4onto#hasGovernanceComponent> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://w3id.org/gov4onto#hasGovernanceComponent> <http://www.w3.org/2000/01/rdf-schema#range> <https://w3id.org/gov4onto#GovernanceComponent> .
+<https://w3id.org/gov4onto#hasGovernanceComponent> <http://www.w3.org/2000/01/rdf-schema#comment> "Relates a governance framework to one of the components that constitute it."@en .
+<https://w3id.org/gov4onto#hasGovernanceComponent> <http://www.w3.org/2000/01/rdf-schema#label> "has governance component" .
+# 
+# https://w3id.org/gov4onto#hasStage
+<https://w3id.org/gov4onto#hasStage> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://w3id.org/gov4onto#hasStage> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/gov4onto#LifecycleModel> .
+<https://w3id.org/gov4onto#hasStage> <http://www.w3.org/2000/01/rdf-schema#range> <https://w3id.org/gov4onto#Stage> .
+<https://w3id.org/gov4onto#hasStage> <http://www.w3.org/2000/01/rdf-schema#comment> "Relates a lifecycle model to one of the stages it includes."@en .
+<https://w3id.org/gov4onto#hasStage> <http://www.w3.org/2000/01/rdf-schema#label> "has stage" .
+# 
+# https://w3id.org/gov4onto#isAccountableFor
+<https://w3id.org/gov4onto#isAccountableFor> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://w3id.org/gov4onto#isAccountableFor> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/gov4onto#Role> .
+<https://w3id.org/gov4onto#isAccountableFor> <http://www.w3.org/2000/01/rdf-schema#range> <https://w3id.org/gov4onto#Responsibility> .
+<https://w3id.org/gov4onto#isAccountableFor> <http://www.w3.org/2000/01/rdf-schema#comment> "Relates a role to a responsibility for which it is accountable within ontology governance."@en .
+<https://w3id.org/gov4onto#isAccountableFor> <http://www.w3.org/2000/01/rdf-schema#label> "is accountable for" .
+# 
+# https://w3id.org/gov4onto#isOperationalizedBy
+<https://w3id.org/gov4onto#isOperationalizedBy> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://w3id.org/gov4onto#isOperationalizedBy> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/gov4onto#Principle> .
+<https://w3id.org/gov4onto#isOperationalizedBy> <http://www.w3.org/2000/01/rdf-schema#range> <https://w3id.org/gov4onto#Requirement> .
+<https://w3id.org/gov4onto#isOperationalizedBy> <http://www.w3.org/2000/01/rdf-schema#comment> "Relates a governance principle to a requirement that makes the principle more concrete and actionable."@en .
+<https://w3id.org/gov4onto#isOperationalizedBy> <http://www.w3.org/2000/01/rdf-schema#label> "is operationalized by" .
+# 
+# https://w3id.org/gov4onto#isSpecifiedBy
+<https://w3id.org/gov4onto#isSpecifiedBy> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://w3id.org/gov4onto#isSpecifiedBy> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/gov4onto#Responsibility> .
+<https://w3id.org/gov4onto#isSpecifiedBy> <http://www.w3.org/2000/01/rdf-schema#range> <https://w3id.org/gov4onto#RACIMatrix> .
+<https://w3id.org/gov4onto#isSpecifiedBy> <http://www.w3.org/2000/01/rdf-schema#comment> "Relates a responsibility to a RACI matrix or responsibility assignment structure where it is specified."@en .
+<https://w3id.org/gov4onto#isSpecifiedBy> <http://www.w3.org/2000/01/rdf-schema#label> "is specified by" .
+# 
+# https://w3id.org/gov4onto#isSupportedBy
+<https://w3id.org/gov4onto#isSupportedBy> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://w3id.org/gov4onto#isSupportedBy> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/gov4onto#Requirement> .
+<https://w3id.org/gov4onto#isSupportedBy> <http://www.w3.org/2000/01/rdf-schema#range> <https://w3id.org/gov4onto#Guideline> .
+<https://w3id.org/gov4onto#isSupportedBy> <http://www.w3.org/2000/01/rdf-schema#comment> "Relates a governance requirement to a guideline that provides recommendations or instructions for satisfying it."@en .
+<https://w3id.org/gov4onto#isSupportedBy> <http://www.w3.org/2000/01/rdf-schema#label> "is supported by" .
+# 
+# https://w3id.org/gov4onto#representedIn
+<https://w3id.org/gov4onto#representedIn> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://w3id.org/gov4onto#representedIn> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/gov4onto#LifecycleModel> .
+<https://w3id.org/gov4onto#representedIn> <http://www.w3.org/2000/01/rdf-schema#range> <https://w3id.org/gov4onto#LifecycleDiagram> .
+<https://w3id.org/gov4onto#representedIn> <http://www.w3.org/2000/01/rdf-schema#comment> "Relates a lifecycle model to a diagram in which it is visually represented."@en .
+<https://w3id.org/gov4onto#representedIn> <http://www.w3.org/2000/01/rdf-schema#label> "represented in" .
+# 
+# 
+# 
+# #################################################################
+# #
+# #    Classes
+# #
+# #################################################################
+# 
+# 
+# https://w3id.org/gov4onto#Activity
+<https://w3id.org/gov4onto#Activity> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/gov4onto#Activity> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/gov4onto#LifecycleComponent> .
+<https://w3id.org/gov4onto#Activity> <http://www.w3.org/2000/01/rdf-schema#comment> "A cohesive group of tasks that take place during a stage. Activities can happen in sequence or in parallel, and they can occur once during the lifecycle or be repeated iteratively."@en .
+<https://w3id.org/gov4onto#Activity> <http://www.w3.org/2000/01/rdf-schema#label> "Activity" .
+# 
+# https://w3id.org/gov4onto#ControlComponent
+<https://w3id.org/gov4onto#ControlComponent> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/gov4onto#ControlComponent> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/gov4onto#GovernanceComponent> .
+<https://w3id.org/gov4onto#ControlComponent> <http://www.w3.org/2000/01/rdf-schema#comment> "A governance component used to assess and monitor whether governance objetives, requirements, or procedures are being followed."@en .
+<https://w3id.org/gov4onto#ControlComponent> <http://www.w3.org/2000/01/rdf-schema#label> "Control Component" .
+# 
+# https://w3id.org/gov4onto#ControlCriteria
+<https://w3id.org/gov4onto#ControlCriteria> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/gov4onto#ControlCriteria> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/gov4onto#ControlComponent> .
+<https://w3id.org/gov4onto#ControlCriteria> <http://www.w3.org/2000/01/rdf-schema#comment> "An indicator, or metric used to evaluate whether a governance requirement, process, or expected outcome is being satisfied."@en .
+<https://w3id.org/gov4onto#ControlCriteria> <http://www.w3.org/2000/01/rdf-schema#label> "Control Criteria" .
+# 
+# https://w3id.org/gov4onto#ControlProcedure
+<https://w3id.org/gov4onto#ControlProcedure> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/gov4onto#ControlProcedure> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/gov4onto#ControlComponent> .
+<https://w3id.org/gov4onto#ControlProcedure> <http://www.w3.org/2000/01/rdf-schema#comment> "A method or verification activity used to check whether governance control criteria are met."@en .
+<https://w3id.org/gov4onto#ControlProcedure> <http://www.w3.org/2000/01/rdf-schema#label> "Control Procedure" .
+# 
+# https://w3id.org/gov4onto#GovernanceComponent
+<https://w3id.org/gov4onto#GovernanceComponent> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/gov4onto#GovernanceComponent> <http://www.w3.org/2000/01/rdf-schema#comment> "An element that forms part of a governance framework and contributes to defining, organising, implementing, or monitoring ontology governance."@en .
+<https://w3id.org/gov4onto#GovernanceComponent> <http://www.w3.org/2000/01/rdf-schema#label> "Governance Component" .
+# 
+# https://w3id.org/gov4onto#GovernanceFramework
+<https://w3id.org/gov4onto#GovernanceFramework> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/gov4onto#GovernanceFramework> <http://www.w3.org/2000/01/rdf-schema#comment> "A structured set of components that defines how the governance of one or more ontologies is organised, implemented, monitored, and maintained within a given context."@en .
+<https://w3id.org/gov4onto#GovernanceFramework> <http://www.w3.org/2000/01/rdf-schema#label> "Governance Framework" .
+# 
+# https://w3id.org/gov4onto#GovernanceMechanism
+<https://w3id.org/gov4onto#GovernanceMechanism> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/gov4onto#GovernanceMechanism> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/gov4onto#NormativeComponent> .
+<https://w3id.org/gov4onto#GovernanceMechanism> <http://www.w3.org/2000/01/rdf-schema#comment> "A normative instrument used to express how ontology governance should be carried out, including principles, requirements, and guidelines."@en .
+<https://w3id.org/gov4onto#GovernanceMechanism> <http://www.w3.org/2000/01/rdf-schema#label> "Governance Mechanism" .
+# 
+# https://w3id.org/gov4onto#GovernedOntology
+<https://w3id.org/gov4onto#GovernedOntology> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/gov4onto#GovernedOntology> <http://www.w3.org/2000/01/rdf-schema#comment> "An ontology whose management is subject to a governance framework."@en .
+<https://w3id.org/gov4onto#GovernedOntology> <http://www.w3.org/2000/01/rdf-schema#label> "Governed Ontology" .
+# 
+# https://w3id.org/gov4onto#Guideline
+<https://w3id.org/gov4onto#Guideline> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/gov4onto#Guideline> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/gov4onto#GovernanceMechanism> .
+<https://w3id.org/gov4onto#Guideline> <http://www.w3.org/2000/01/rdf-schema#comment> "Recommendations and methodological suggestions that support the development of the resource in accordance with the established principles and requirements."@en .
+<https://w3id.org/gov4onto#Guideline> <http://www.w3.org/2000/01/rdf-schema#label> "Guideline" .
+# 
+# https://w3id.org/gov4onto#LifecycleComponent
+<https://w3id.org/gov4onto#LifecycleComponent> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/gov4onto#LifecycleComponent> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/gov4onto#GovernanceComponent> .
+<https://w3id.org/gov4onto#LifecycleComponent> <http://www.w3.org/2000/01/rdf-schema#comment> "A governance component that describes how ontology governance is organised across stages and activities over time."@en .
+<https://w3id.org/gov4onto#LifecycleComponent> <http://www.w3.org/2000/01/rdf-schema#label> "Lifecycle Component" .
+# 
+# https://w3id.org/gov4onto#LifecycleDiagram
+<https://w3id.org/gov4onto#LifecycleDiagram> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/gov4onto#LifecycleDiagram> <http://www.w3.org/2000/01/rdf-schema#comment> "A visual representation of a lifecycle model, showing its stages, activities."@en .
+<https://w3id.org/gov4onto#LifecycleDiagram> <http://www.w3.org/2000/01/rdf-schema#label> "Lifecycle Diagram" .
+# 
+# https://w3id.org/gov4onto#LifecycleModel
+<https://w3id.org/gov4onto#LifecycleModel> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/gov4onto#LifecycleModel> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/gov4onto#LifecycleComponent> .
+<https://w3id.org/gov4onto#LifecycleModel> <http://www.w3.org/2000/01/rdf-schema#comment> "Representation that provides a reference structure that describes the evolution of an ontology over time"@en .
+<https://w3id.org/gov4onto#LifecycleModel> <http://www.w3.org/2000/01/rdf-schema#label> "Lifecycle Model" .
+# 
+# https://w3id.org/gov4onto#ManagementPlatform
+<https://w3id.org/gov4onto#ManagementPlatform> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/gov4onto#ManagementPlatform> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/gov4onto#Resource> .
+<https://w3id.org/gov4onto#ManagementPlatform> <http://www.w3.org/2000/01/rdf-schema#comment> "A tool used to coordinate, track, document, or manage ontology governance tasks, decisions, responsibilities, or resources."@en .
+<https://w3id.org/gov4onto#ManagementPlatform> <http://www.w3.org/2000/01/rdf-schema#label> "Management Platform" .
+# 
+# https://w3id.org/gov4onto#NormativeComponent
+<https://w3id.org/gov4onto#NormativeComponent> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/gov4onto#NormativeComponent> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/gov4onto#GovernanceComponent> .
+<https://w3id.org/gov4onto#NormativeComponent> <http://www.w3.org/2000/01/rdf-schema#comment> "A governance component that defines the principles, policies, requirements, or recommendations that guide ontology governance."@en .
+<https://w3id.org/gov4onto#NormativeComponent> <http://www.w3.org/2000/01/rdf-schema#label> "Normative Component" .
+# 
+# https://w3id.org/gov4onto#OperationalComponent
+<https://w3id.org/gov4onto#OperationalComponent> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/gov4onto#OperationalComponent> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/gov4onto#GovernanceComponent> .
+<https://w3id.org/gov4onto#OperationalComponent> <http://www.w3.org/2000/01/rdf-schema#comment> "A governance component that provides practical means, resources, tools, or materials to support the execution of ontology governance."@en .
+<https://w3id.org/gov4onto#OperationalComponent> <http://www.w3.org/2000/01/rdf-schema#label> "Operational Component" .
+# 
+# https://w3id.org/gov4onto#OrganisationalComponent
+<https://w3id.org/gov4onto#OrganisationalComponent> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/gov4onto#OrganisationalComponent> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/gov4onto#GovernanceComponent> .
+<https://w3id.org/gov4onto#OrganisationalComponent> <http://www.w3.org/2000/01/rdf-schema#comment> "A governance component that describes how roles, responsibilities, and accountability arrangements are structured within ontology governance."@en .
+<https://w3id.org/gov4onto#OrganisationalComponent> <http://www.w3.org/2000/01/rdf-schema#label> "Organisational Component" .
+# 
+# https://w3id.org/gov4onto#Principle
+<https://w3id.org/gov4onto#Principle> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/gov4onto#Principle> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/gov4onto#GovernanceMechanism> .
+<https://w3id.org/gov4onto#Principle> <http://www.w3.org/2000/01/rdf-schema#comment> "Foundational ideas that establish the values and intentions of governance. They define the desired outcomes and the states to be achieved. Each principle refers to what should happen."@en .
+<https://w3id.org/gov4onto#Principle> <http://www.w3.org/2000/01/rdf-schema#label> "Principle" .
+# 
+# https://w3id.org/gov4onto#RACIMatrix
+<https://w3id.org/gov4onto#RACIMatrix> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/gov4onto#RACIMatrix> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/gov4onto#OrganisationalComponent> .
+<https://w3id.org/gov4onto#RACIMatrix> <http://www.w3.org/2000/01/rdf-schema#comment> "A responsibility assignment structure that specifies the involvement of roles in governance responsibilities, commonly distinguishing who is responsible, accountable, consulted, or informed."@en .
+<https://w3id.org/gov4onto#RACIMatrix> <http://www.w3.org/2000/01/rdf-schema#label> "RACIMatrix" .
+# 
+# https://w3id.org/gov4onto#Requirement
+<https://w3id.org/gov4onto#Requirement> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/gov4onto#Requirement> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/gov4onto#GovernanceMechanism> .
+<https://w3id.org/gov4onto#Requirement> <http://www.w3.org/2000/01/rdf-schema#comment> "Statements that express a need and must be fulfilled to comply with the principles."@en .
+<https://w3id.org/gov4onto#Requirement> <http://www.w3.org/2000/01/rdf-schema#label> "Requirement" .
+# 
+# https://w3id.org/gov4onto#Resource
+<https://w3id.org/gov4onto#Resource> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/gov4onto#Resource> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/gov4onto#OperationalComponent> .
+<https://w3id.org/gov4onto#Resource> <http://www.w3.org/2000/01/rdf-schema#comment> "An asset, material, tool or artefact used to support the implementation or execution of ontology governance."@en .
+<https://w3id.org/gov4onto#Resource> <http://www.w3.org/2000/01/rdf-schema#label> "Resource" .
+# 
+# https://w3id.org/gov4onto#Responsibility
+<https://w3id.org/gov4onto#Responsibility> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/gov4onto#Responsibility> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/gov4onto#OrganisationalComponent> .
+<https://w3id.org/gov4onto#Responsibility> <http://www.w3.org/2000/01/rdf-schema#comment> "A duty, obligation, or area of accountability assigned to a role within ontology governance."@en .
+<https://w3id.org/gov4onto#Responsibility> <http://www.w3.org/2000/01/rdf-schema#label> "Responsibility" .
+# 
+# https://w3id.org/gov4onto#Role
+<https://w3id.org/gov4onto#Role> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/gov4onto#Role> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/gov4onto#OrganisationalComponent> .
+<https://w3id.org/gov4onto#Role> <http://www.w3.org/2000/01/rdf-schema#comment> "An organisational function or position assigned to an agent or group of agents involved in ontology governance."@en .
+<https://w3id.org/gov4onto#Role> <http://www.w3.org/2000/01/rdf-schema#label> "Role" .
+# 
+# https://w3id.org/gov4onto#Stage
+<https://w3id.org/gov4onto#Stage> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/gov4onto#Stage> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/gov4onto#LifecycleComponent> .
+<https://w3id.org/gov4onto#Stage> <http://www.w3.org/2000/01/rdf-schema#comment> "A phase within a lifecycle model in which one or more governance activities are carried out."@en .
+<https://w3id.org/gov4onto#Stage> <http://www.w3.org/2000/01/rdf-schema#label> "Stage" .
+# 
+# https://w3id.org/gov4onto#Tool
+<https://w3id.org/gov4onto#Tool> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/gov4onto#Tool> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/gov4onto#Resource> .
+<https://w3id.org/gov4onto#Tool> <http://www.w3.org/2000/01/rdf-schema#comment> "A software, service, or technical instrument used to support ontology governance activities."@en .
+<https://w3id.org/gov4onto#Tool> <http://www.w3.org/2000/01/rdf-schema#label> "Tool" .
+# 
+# https://w3id.org/gov4onto#TrainingMaterial
+<https://w3id.org/gov4onto#TrainingMaterial> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/gov4onto#TrainingMaterial> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/gov4onto#Resource> .
+<https://w3id.org/gov4onto#TrainingMaterial> <http://www.w3.org/2000/01/rdf-schema#comment> "A learning resource designed to help users, contributors, or governance participants understand and apply ontology governance practices."@en .
+<https://w3id.org/gov4onto#TrainingMaterial> <http://www.w3.org/2000/01/rdf-schema#label> "Training Material" .
+# 
+# Generated by the OWL API (version 5.1.18) https://github.com/owlcs/owlapi/
