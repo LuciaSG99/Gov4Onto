@@ -1,0 +1,115 @@
+@prefix gov4onto: <https://example.org/gov4onto#> .
+@prefix go4onto-skos: <https://example.org/gov4onto-skos#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix schema: <https://schema.org/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix s4city: <https://saref.etsi.org/saref4city/> .
+
+# Provisional ontology IRI and local namespaces: replace with definitive IRIs.
+<https://example.org/gov4onto> a owl:Ontology .
+
+# Classes
+# Metadata listed on GovernanceFramework and GovernedOntology:
+# dcterms:creator, dcterms:contributor, schema:maintainer, dcterms:license,
+# owl:versionIRI, owl:versionInfo, dcterms:created, dcterms:modified,
+# gov4onto:confidentialityLevel.
+# Their intended property types/ranges are not specified in the diagram.
+# No new axioms for external metadata properties are asserted here.
+
+gov4onto:GovernanceFramework a owl:Class .
+gov4onto:GovernedOntology a owl:Class .
+gov4onto:GovernanceComponent a owl:Class .
+gov4onto:GovernanceMechanism a owl:Class ;
+    rdfs:subClassOf gov4onto:GovernanceComponent .
+gov4onto:Principle a owl:Class ;
+    rdfs:subClassOf gov4onto:GovernanceMechanism .
+gov4onto:Requirement a owl:Class ;
+    rdfs:subClassOf gov4onto:GovernanceMechanism .
+gov4onto:Guideline a owl:Class ;
+    rdfs:subClassOf gov4onto:GovernanceMechanism .
+gov4onto:Role a owl:Class ;
+    rdfs:subClassOf gov4onto:GovernanceComponent .
+gov4onto:Responsibility a owl:Class .
+gov4onto:RoleSpecificationDocument a owl:Class .
+gov4onto:LifecycleModel a owl:Class ;
+    rdfs:subClassOf gov4onto:GovernanceComponent .
+gov4onto:Stage a owl:Class .
+gov4onto:Activity a owl:Class .
+gov4onto:LifecycleRepresentation a owl:Class .
+gov4onto:Resource a owl:Class ;
+    rdfs:subClassOf gov4onto:GovernanceComponent .
+gov4onto:TrainingMaterial a owl:Class ;
+    rdfs:subClassOf gov4onto:Resource .
+gov4onto:Tool a owl:Class ;
+    rdfs:subClassOf gov4onto:Resource .
+gov4onto:ManagementPlatform a owl:Class ;
+    rdfs:subClassOf gov4onto:Resource .
+gov4onto:ControlCriteria a owl:Class ;
+    rdfs:subClassOf gov4onto:GovernanceComponent, s4city:KeyPerformanceIndicator .
+
+# Reused classes. Organization corrects the spelling in the diagram.
+schema:Person a owl:Class .
+schema:Organization a owl:Class .
+s4city:KeyPerformanceIndicator a owl:Class .
+skos:Concept a owl:Class .
+
+# Object properties
+
+gov4onto:hasGovernanceComponent a owl:ObjectProperty ;
+    rdfs:range gov4onto:GovernanceComponent .
+gov4onto:governsOntology a owl:ObjectProperty ;
+    rdfs:domain gov4onto:GovernanceFramework ;
+    rdfs:range gov4onto:GovernedOntology .
+gov4onto:isOperationalizedBy a owl:ObjectProperty ;
+    rdfs:domain gov4onto:Principle ;
+    rdfs:range gov4onto:Requirement .
+gov4onto:isSupportedBy a owl:ObjectProperty ;
+    rdfs:domain gov4onto:Requirement ;
+    rdfs:range gov4onto:Guideline .
+gov4onto:guidesExecutionOf a owl:ObjectProperty ;
+    rdfs:domain gov4onto:Guideline ;
+    rdfs:range gov4onto:Activity .
+gov4onto:isAccountableFor a owl:ObjectProperty ;
+    rdfs:domain gov4onto:Role ;
+    rdfs:range gov4onto:Responsibility .
+gov4onto:executes a owl:ObjectProperty ;
+    rdfs:domain gov4onto:Role ;
+    rdfs:range gov4onto:Activity .
+gov4onto:isSpecifiedBy a owl:ObjectProperty ;
+    rdfs:domain gov4onto:Role ;
+    rdfs:range gov4onto:RoleSpecificationDocument .
+gov4onto:isPlayedBy a owl:ObjectProperty ;
+    rdfs:domain gov4onto:Role ;
+    rdfs:range [ a owl:Class ; owl:unionOf ( schema:Person schema:Organization ) ] .
+# Interpret the inline skos:inScheme notation as a class expression.
+gov4onto:hasRoleCategory a owl:ObjectProperty ;
+    rdfs:domain gov4onto:Role ;
+    rdfs:range [ a owl:Class ; owl:intersectionOf ( skos:Concept
+        [ a owl:Restriction ; owl:onProperty skos:inScheme ;
+          owl:hasValue go4onto-skos:RoleCategory ] ) ] .
+skos:inScheme a owl:ObjectProperty .
+go4onto-skos:RoleCategory a owl:NamedIndividual, skos:ConceptScheme .
+gov4onto:hasStage a owl:ObjectProperty ;
+    rdfs:domain gov4onto:LifecycleModel ;
+    rdfs:range gov4onto:Stage .
+gov4onto:hasActivity a owl:ObjectProperty ;
+    rdfs:domain gov4onto:Stage ;
+    rdfs:range gov4onto:Activity .
+gov4onto:representedIn a owl:ObjectProperty ;
+    rdfs:domain gov4onto:LifecycleModel ;
+    rdfs:range gov4onto:LifecycleRepresentation .
+gov4onto:assists a owl:ObjectProperty ;
+    rdfs:domain gov4onto:Resource .
+
+# Datatype properties
+# A union avoids imposing all three classes simultaneously as domains.
+gov4onto:hasIdentifier a owl:DatatypeProperty ;
+    rdfs:domain [ a owl:Class ; owl:unionOf
+        ( gov4onto:Principle gov4onto:Requirement gov4onto:Guideline ) ] ;
+    rdfs:range xsd:string .
+
+# Pending decision: confidentialityLevel property type and range.
